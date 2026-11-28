@@ -1,0 +1,8 @@
+{
+  "name": "EcoLens",
+  "description": "AI-powered environmental monitoring platform combining satellite telemetry, vegetation and water spectral indicators, and Google Earth Engine workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
